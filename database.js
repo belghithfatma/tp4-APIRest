@@ -1,6 +1,5 @@
 const sqlite3 = require('sqlite3').verbose();
 
-// Connexion à la base de données SQLite
 const db = new sqlite3.Database(
   './maBaseDeDonnees.sqlite',
   sqlite3.OPEN_READWRITE | sqlite3.OPEN_CREATE,
